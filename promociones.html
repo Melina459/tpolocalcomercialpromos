@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Promociones – Pamadei Cosméticos</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="promociones.css" />
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <input type="checkbox" id="menu-toggle" />
+      <div class="logo">
+        <a href="index.html"><img src="img/logo.png" alt="Pamadei Cosméticos" /></a>
+      </div>
+      <label for="menu-toggle" class="menu-icon">☰</label>
+      <nav class="nav-main">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="promociones.html" class="active">Promociones</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="promos-hero">
+      <div class="container">
+        <h1>Promociones</h1>
+
+        <div class="promo-list">
+          <article class="promo-card">
+            <h3>50%Off en el segundo producto igual</h3>
+          </article>
+
+          <article class="promo-card">
+            <h3>3x2 en todas las combinaciones</h3>
+          </article>
+
+          <article class="promo-card">
+            <h3>10% de descuento superando $16.000</h3>
+          </article>
+        </div>
+       
+        <div class="promo-instructions">
+        <p>
+          <strong>Elegí tus productos, seleccioná cantidades y te mostramos automáticamente el mejor descuento:</strong>
+        </p>
+        </div>
+
+        <form id="carrito-form" class="selector-productos" novalidate>
+
+          <label class="producto-row">
+            <div class="producto-left">
+              <img src="img/crema-hidratante.png" alt="Crema Hidratante" />
+              <div class="producto-info">
+                <strong>Crema Hidratante</strong>
+                <div>$17.000</div>
+              </div>
+            </div>
+            <input type="number" min="0" value="0" step="1"
+                   class="cantidad-input"
+                   data-name="Crema Hidratante"
+                   data-price="17000" />
+          </label>
+
+          <label class="producto-row">
+            <div class="producto-left">
+              <img src="img/serum.png" alt="Sérum Ácido Hialurónico" />
+              <div class="producto-info">
+                <strong>Sérum Ácido Hialurónico</strong>
+                <div>$15.000</div>
+              </div>
+            </div>
+            <input type="number" min="0" value="0" step="1"
+                   class="cantidad-input"
+                   data-name="Sérum Ácido Hialurónico"
+                   data-price="15000" />
+          </label>
+
+          <label class="producto-row">
+            <div class="producto-left">
+              <img src="img/bruma.png" alt="Bruma Facial" />
+              <div class="producto-info">
+                <strong>Bruma Facial</strong>
+                <div>$15.000</div>
+              </div>
+            </div>
+            <input type="number" min="0" value="0" step="1"
+                   class="cantidad-input"
+                   data-name="Bruma Facial"
+                   data-price="15000" />
+          </label>
+
+          <label class="producto-row">
+            <div class="producto-left">
+              <img src="img/espuma.png" alt="Espuma de Limpieza" />
+              <div class="producto-info">
+                <strong>Espuma de Limpieza</strong>
+                <div>$22.000</div>
+              </div>
+            </div>
+            <input type="number" min="0" value="0" step="1"
+                   class="cantidad-input"
+                   data-name="Espuma de Limpieza"
+                   data-price="22000" />
+          </label>
+
+          <label class="producto-row">
+            <div class="producto-left">
+              <img src="img/gel-criogeno-reductor.jpg" alt="Gel Criogeno Reductor" />
+              <div class="producto-info">
+                <strong>Gel Criogeno Reductor</strong>
+                <div>$28.000</div>
+              </div>
+            </div>
+            <input type="number" min="0" value="0" step="1"
+                   class="cantidad-input"
+                   data-name="Gel Criogeno Reductor"
+                   data-price="28000" />
+          </label>
+
+          <label class="producto-row">
+            <div class="producto-left">
+              <img src="img/crema-antiestrias.jpg" alt="Crema Antiestrías" />
+              <div class="producto-info">
+                <strong>Crema Antiestrías</strong>
+                <div>$29.000</div>
+              </div>
+            </div>
+            <input type="number" min="0" value="0" step="1"
+                   class="cantidad-input"
+                   data-name="Crema Antiestrías"
+                   data-price="29000" />
+          </label>
+
+          <label class="producto-row">
+            <div class="producto-left">
+              <img src="img/espuma-reductora-anticelulitica.jpg" alt="Espuma Reductora Anticelulítica" />
+              <div class="producto-info">
+                <strong>Espuma Reductora Anticelulítica</strong>
+                <div>$26.000</div>
+              </div>
+            </div>
+            <input type="number" min="0" value="0" step="1"
+                   class="cantidad-input"
+                   data-name="Espuma Reductora Anticelulítica"
+                   data-price="26000" />
+          </label>
+        </form>
+
+        <div id="resultados" class="resultados">
+          <div class="result-row"><span>Subtotal</span><span id="subtotal">$0</span></div>
+          <div class="result-row"><span>Promoción aplicada</span><span id="promo-aplicada">-</span></div>
+          <div class="result-row"><span>Descuento</span><strong id="descuento">$0</strong></div>
+          <div class="result-row"><span>Total</span><strong id="total-final">$0</strong></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>© 2025 Pamadei Cosméticos. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="promociones.js"></script>
+</body>
+</html>

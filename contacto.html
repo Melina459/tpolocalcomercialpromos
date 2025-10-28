@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Pamadei Cosméticos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+
+      <input type="checkbox" id="menu-toggle">
+
+      <div class="logo">
+        <a href="index.html">
+          <img src="img/logo.png" alt="Pamadei Cosméticos">
+        </a>
+      </div>
+
+      <label for="menu-toggle" class="menu-icon">☰</label>
+
+      <nav class="nav-main">
+        <ul>
+          <li><a href="index.html" class="active">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="promociones.html">Promociones</a></li>
+
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contacto">
+    <div class="contacto-flex">
+      <section class="datos-contacto">
+        <h2>Datos de contacto</h2>
+        <p><strong>Teléfono:</strong> +54 9 11 3262 0189</p>
+        <p><strong>Dirección:</strong> Galería Central, Local 25 - Buenos Aires</p>
+        <p><strong>Email:</strong> pamadeicosmeticos@gmail.com</p>
+        <p><strong>Instagram:</strong> 
+          <a href="https://instagram.com/pamadei.cosmeticos" target="_blank">pamadei.cosmeticos</a>
+        </p>
+      </section>
+
+      <section>
+        <h2>Envíanos un mensaje</h2>
+        <form class="form-contacto">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="ej.: María Pérez" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="ej.: tuemail@email.com" required>
+
+          <label for="telefono">Teléfono</label>
+          <input type="tel" id="telefono" name="telefono" placeholder="ej.: 1123445567">
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" placeholder="ej.: Tu mensaje" required></textarea>
+
+          <button type="submit" class="btn-primary">Enviar</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>© 2025 Pamadei Cosméticos. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>
